@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .small {
+            display: none;
+        }
+        .big {
+            display: inline;
+            font-size: 50px;
+            background-color: lightgreen;
+            padding: 10px;
+        }
+        .content {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 200px;
+            }
+        @media only screen and (max-width: 500px) {
+            .small {
+                display: inline;
+                background-color: red;
+                padding: 10px;
+                color: white;
+            }
+            .big {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="content">
+            <span class="small">I'm small</span>
+            <span class="big">I'm big</span>
+        </div>
+    </div>
+</body>
+</html>
